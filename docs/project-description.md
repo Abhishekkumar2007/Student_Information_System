@@ -1,0 +1,1 @@
+Simple Java student management project.
